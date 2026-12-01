@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>英语时态的底层原理</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../node_modules/@fontsource/noto-sans-sc/400.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/noto-sans-sc/700.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/noto-sans-sc/900.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/fredoka/500.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/fredoka/700.css">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"../node_modules/three/build/three.module.js","three/addons/":"../node_modules/three/examples/jsm/"}}</script>
+</head>
+<body>
+<div id="stage">
+  <canvas id="gl"></canvas>
+  <div id="vignette"></div>
+  <div id="fx-fog"></div>
+
+  <!-- section chip -->
+  <div id="chip" class="ov"><span class="num"></span><span class="cn"></span><span class="en"></span></div>
+
+  <!-- intro title -->
+  <div id="title" class="ov">
+    <div class="kicker">English Tenses · Under the Hood</div>
+    <h1><span class="t1">英语时态</span><span class="t2">的底层原理</span></h1>
+    <div class="formula-mini"><b class="time">时间</b><i>+</i><b class="view">视角</b></div>
+  </div>
+
+  <!-- misconception -->
+  <div id="myth" class="ov">
+    <div class="rule">
+      <div class="tag">常见误区</div>
+      <div class="row"><span class="pill past">过去发生的动作</span><span class="arrow">⟹</span><span class="pill only">只能用 <b>一般过去时</b></span></div>
+      <div class="stamp">?</div>
+    </div>
+  </div>
+  <div id="cards" class="ov">
+    <div class="card c0"><div class="en">Tom <b>ate</b> an apple.</div><div class="cn">一般过去时</div></div>
+    <div class="card c1"><div class="en">Tom <b>was eating</b> an apple.</div><div class="cn">过去进行时</div></div>
+    <div class="card c2"><div class="en">Tom <b>has eaten</b> the apple.</div><div class="cn">现在完成时</div></div>
+    <div class="card c3"><div class="en">Tom <b>had eaten</b> the apple.</div><div class="cn">过去完成时</div></div>
+  </div>
+  <div id="neq" class="ov">时态 <span>≠</span> 时间</div>
+
+  <!-- legend of E R S -->
+  <div id="legend" class="ov">
+    <div class="li e"><i></i><b>E</b><span>事件时间</span></div>
+    <div class="li r"><i></i><b>R</b><span>观察点</span></div>
+    <div class="li s"><i></i><b>S</b><span>说话时间（现在）</span></div>
+  </div>
+
+  <!-- example sentence + chips -->
+  <div id="sentence" class="ov"><div class="en"></div><div class="tags"></div></div>
+  <div id="rule-line" class="ov"></div>
+  <div id="warn" class="ov"><span class="x">✗</span> I have eaten the apple <s>last night</s>.<div class="why">现在完成时 · 观察点在“现在”</div></div>
+
+  <!-- speech bubbles (positioned from 3D) -->
+  <div id="bub-mom" class="bubble ov"></div>
+  <div id="bub-tom" class="bubble ov"></div>
+  <div id="ongoing" class="ov"><span class="dot"></span>进行中 · in progress</div>
+
+  <!-- comparison labels -->
+  <div id="cmp-labels" class="ov"></div>
+
+  <!-- law -->
+  <div id="law" class="ov">
+    <div class="eq"><span class="lhs">时态</span><span class="op">=</span><span class="time">时间</span><span class="op">+</span><span class="view">视角</span></div>
+    <div class="q-time">观察点在哪？ <em>过去 / 现在</em></div>
+    <div class="q-view">怎么看？ <em>整体 / 过程 / 结果</em></div>
+    <div id="grid">
+      <div class="corner"></div>
+      <div class="ch">整体</div><div class="ch">过程</div><div class="ch">结果</div>
+      <div class="rh">过去</div>
+      <div class="cell k0">ate</div><div class="cell k1">was eating</div><div class="cell k3">had eaten</div>
+      <div class="rh">现在</div>
+      <div class="cell dim"><span>eat(s)<sup>*</sup></span></div><div class="cell dim">is eating</div><div class="cell k2">have eaten</div>
+    </div>
+    <div class="foot">* 现在时的“整体”多用于习惯与事实 · 灰色格子：举一反三</div>
+  </div>
+  <div id="ask" class="ov">我的眼睛，<b>站在哪里？</b></div>
+
+  <!-- end card -->
+  <div id="endcard" class="ov">
+    <h2>时态 = <span class="time">时间</span> + <span class="view">视角</span></h2>
+    <div class="four">
+      <div><b>ate</b><span>过去 · 整体</span></div>
+      <div><b>was eating</b><span>过去 · 过程</span></div>
+      <div><b>have eaten</b><span>现在 · 结果</span></div>
+      <div><b>had eaten</b><span>过去 · 结果</span></div>
+    </div>
+    <div class="ref">理论参考 · Reichenbach (1947) 事件时间 E / 参照时间 R / 说话时间 S · Comrie (1976) <i>Aspect</i></div>
+  </div>
+
+  <div id="subs" class="ov"></div>
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
