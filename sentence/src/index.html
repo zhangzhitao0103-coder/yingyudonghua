@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>长难句的形成与拆解</title>
+<link rel="stylesheet" href="../node_modules/@fontsource/noto-sans-sc/400.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/noto-sans-sc/700.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/noto-sans-sc/900.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/fredoka/500.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/fredoka/600.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/fredoka/700.css">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"../node_modules/three/build/three.module.js","three/addons/":"../node_modules/three/examples/jsm/"}}</script>
+</head>
+<body>
+<div id="stage">
+  <canvas id="gl"></canvas>
+  <div id="vignette"></div>
+
+  <div id="chip" class="ov"><span class="num"></span><span class="cn"></span><span class="en"></span></div>
+  <div id="counter" class="ov">
+    <div class="c len"><span class="k">句长</span><b>4</b><span class="u">词</span></div>
+    <div class="c core"><span class="k">主干</span><b>3</b><span class="u">块</span></div>
+  </div>
+  <div id="legend" class="ov"></div>
+
+  <div id="title" class="ov">
+    <div class="kicker">Long Sentences · Build &amp; Break</div>
+    <h1>长难句的<span class="y">形成</span>与<span class="b">拆解</span></h1>
+    <div class="sub">句子越长 ≠ 主干越复杂</div>
+  </div>
+
+  <div id="myth" class="ov">
+    <div class="tag">常见误区</div>
+    <div class="row"><span>句子越长</span><i>⟹</i><span>核心结构越复杂</span></div>
+    <div class="stamp">?</div>
+  </div>
+  <div id="truth" class="ov">核心骨架 = <b>3</b> 块积木</div>
+
+  <div id="method" class="ov">
+    <div class="step s1"><div class="n">1</div><div><b>先找主干</b><span>谁 · 做了什么 · 对象是什么</span></div></div>
+    <div class="step s2"><div class="n">2</div><div><b>再处理修饰</b><span>每块彩色积木，修饰哪一个核心？</span></div></div>
+  </div>
+
+  <div id="law" class="ov">
+    <div class="l1">先找<b class="core">主干</b>，再处理<b class="mod">修饰</b></div>
+    <div class="l2">句子长度 <span>≠</span> 核心结构的复杂程度</div>
+  </div>
+
+  <div id="endcard" class="ov">
+    <h2>先找<b class="core">主干</b>，再处理<b class="mod">修饰</b></h2>
+    <div class="formula"><span class="sv">The boy</span><span class="vv">likes</span><span class="ov2">music</span></div>
+    <div class="cats"></div>
+    <div class="ref">理论参考 · 句子成分分析（主干 + 修饰）· 依存语法中的“核心词—修饰语”关系</div>
+  </div>
+
+  <div id="sent" class="ov"></div>
+  <div id="subs" class="ov"></div>
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>

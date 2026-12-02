@@ -1,0 +1,208 @@
+{
+ "segments": [
+  {
+   "id": "intro",
+   "start": 0.0,
+   "end": 6.126
+  },
+  {
+   "id": "mis",
+   "start": 6.126,
+   "end": 19.033
+  },
+  {
+   "id": "core",
+   "start": 19.033,
+   "end": 34.378
+  },
+  {
+   "id": "add",
+   "start": 34.378,
+   "end": 62.776
+  },
+  {
+   "id": "long",
+   "start": 62.776,
+   "end": 84.748
+  },
+  {
+   "id": "dis",
+   "start": 84.748,
+   "end": 108.416
+  },
+  {
+   "id": "re",
+   "start": 108.416,
+   "end": 121.191
+  },
+  {
+   "id": "law",
+   "start": 121.191,
+   "end": 131.107
+  },
+  {
+   "id": "end",
+   "start": 131.107,
+   "end": 137.107
+  }
+ ],
+ "cues": {
+  "i1": {
+   "start": 0.8,
+   "end": 4.726,
+   "seg": "intro",
+   "text": "高中英语长难句：它是怎么长出来的，又该怎么拆？"
+  },
+  "m1": {
+   "start": 6.726,
+   "end": 12.655,
+   "seg": "mis",
+   "text": "看到这样一个长句，很多同学的第一反应是：句子这么长，结构一定很复杂。"
+  },
+  "m2": {
+   "start": 13.105,
+   "end": 17.833,
+   "seg": "mis",
+   "text": "可真相是：句子再长，它的核心骨架，可能只有三块积木。"
+  },
+  "b1": {
+   "start": 19.833,
+   "end": 22.19,
+   "seg": "core",
+   "text": "我们从一个最简单的句子开始。"
+  },
+  "b2": {
+   "start": 22.94,
+   "end": 24.421,
+   "seg": "core",
+   "text": "The boy likes music."
+  },
+  "b3": {
+   "start": 25.471,
+   "end": 30.762,
+   "seg": "core",
+   "text": "蓝色是主语，the boy；红色是谓语，likes；橙色是宾语，music。"
+  },
+  "b4": {
+   "start": 31.212,
+   "end": 33.378,
+   "seg": "core",
+   "text": "这三块，就是句子的主干。"
+  },
+  "a1": {
+   "start": 35.178,
+   "end": 39.283,
+   "seg": "add",
+   "text": "第一步，加定语。shy 修饰 boy，classical 修饰 music。"
+  },
+  "a2": {
+   "start": 39.733,
+   "end": 44.596,
+   "seg": "add",
+   "text": "第二步，加状语。secretly 修饰谓语 likes，说明他怎样喜欢。"
+  },
+  "a3": {
+   "start": 45.046,
+   "end": 50.47,
+   "seg": "add",
+   "text": "第三步，加介词短语。in the corner，跟在 boy 后面，说明是哪个男孩。"
+  },
+  "a4": {
+   "start": 50.92,
+   "end": 56.056,
+   "seg": "add",
+   "text": "第四步，加非谓语结构。wearing headphones，继续修饰这个男孩。"
+  },
+  "a5": {
+   "start": 56.506,
+   "end": 61.976,
+   "seg": "add",
+   "text": "第五步，加定语从句。that his grandfather used to play，修饰 music。"
+  },
+  "g1": {
+   "start": 63.576,
+   "end": 66.457,
+   "seg": "long",
+   "text": "句子从四个词，变成了十八个词。"
+  },
+  "g2": {
+   "start": 67.207,
+   "end": 74.675,
+   "seg": "long",
+   "text": "The shy boy in the corner wearing headphones secretly likes classical music that his grandfather used to play."
+  },
+  "g3": {
+   "start": 75.925,
+   "end": 83.748,
+   "seg": "long",
+   "text": "但请注意：所有彩色积木都是修饰成分，它们都挂在主干上。最高的三块积木，一块也没有变。"
+  },
+  "d1": {
+   "start": 85.548,
+   "end": 89.357,
+   "seg": "dis",
+   "text": "现在启动拆解程序，从外到内，一层一层拆。"
+  },
+  "d2": {
+   "start": 89.807,
+   "end": 91.13,
+   "seg": "dis",
+   "text": "拆掉定语从句。"
+  },
+  "d3": {
+   "start": 92.78,
+   "end": 94.223,
+   "seg": "dis",
+   "text": "拆掉非谓语结构。"
+  },
+  "d4": {
+   "start": 95.873,
+   "end": 97.11,
+   "seg": "dis",
+   "text": "拆掉介词短语。"
+  },
+  "d5": {
+   "start": 98.76,
+   "end": 99.653,
+   "seg": "dis",
+   "text": "拆掉状语。"
+  },
+  "d6": {
+   "start": 101.303,
+   "end": 102.661,
+   "seg": "dis",
+   "text": "最后，拆掉定语。"
+  },
+  "d7": {
+   "start": 104.311,
+   "end": 107.416,
+   "seg": "dis",
+   "text": "剩下的，还是那句：The boy likes music."
+  },
+  "r1": {
+   "start": 109.216,
+   "end": 114.577,
+   "seg": "re",
+   "text": "所以遇到长难句，第一步，先找主干：谁，做了什么，对象是什么。"
+  },
+  "r2": {
+   "start": 115.027,
+   "end": 120.191,
+   "seg": "re",
+   "text": "第二步，再处理修饰：每一块彩色积木，各自修饰哪一个核心。"
+  },
+  "l1": {
+   "start": 121.991,
+   "end": 126.456,
+   "seg": "law",
+   "text": "记住长难句分析的核心原则：先找主干，再处理修饰。"
+  },
+  "l2": {
+   "start": 126.906,
+   "end": 130.107,
+   "seg": "law",
+   "text": "句子的长度，不等于核心结构的复杂程度。"
+  }
+ },
+ "duration": 137.107
+}

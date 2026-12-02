@@ -1,0 +1,40 @@
+{
+ "voice": {"model": "vits-melo-tts-zh_en", "sid": 0, "speed": 0.96},
+ "segments": [
+  {"id": "intro", "lead": 0.8, "tail": 1.4, "lines": [
+   {"id": "i1", "text": "高中英语长难句：它是怎么长出来的，又该怎么拆？"}]},
+  {"id": "mis", "lead": 0.6, "tail": 1.2, "lines": [
+   {"id": "m1", "text": "看到这样一个长句，很多同学的第一反应是：句子这么长，结构一定很复杂。"},
+   {"id": "m2", "text": "可真相是：句子再长，它的核心骨架，可能只有三块积木。"}]},
+  {"id": "core", "lead": 0.8, "tail": 1.0, "lines": [
+   {"id": "b1", "text": "我们从一个最简单的句子开始。"},
+   {"id": "b2", "text": "The boy likes music.", "speed": 0.82, "pre": 0.3, "post": 0.6},
+   {"id": "b3", "text": "蓝色是主语，the boy；红色是谓语，likes；橙色是宾语，music。"},
+   {"id": "b4", "text": "这三块，就是句子的主干。"}]},
+  {"id": "add", "lead": 0.8, "tail": 0.8, "lines": [
+   {"id": "a1", "text": "第一步，加定语。shy 修饰 boy，classical 修饰 music。"},
+   {"id": "a2", "text": "第二步，加状语。secretly 修饰谓语 likes，说明他怎样喜欢。"},
+   {"id": "a3", "text": "第三步，加介词短语。in the corner，跟在 boy 后面，说明是哪个男孩。"},
+   {"id": "a4", "text": "第四步，加非谓语结构。wearing headphones，继续修饰这个男孩。"},
+   {"id": "a5", "text": "第五步，加定语从句。that his grandfather used to play，修饰 music。"}]},
+  {"id": "long", "lead": 0.8, "tail": 1.0, "lines": [
+   {"id": "g1", "text": "句子从四个词，变成了十八个词。"},
+   {"id": "g2", "text": "The shy boy in the corner wearing headphones secretly likes classical music that his grandfather used to play.", "speed": 0.85, "pre": 0.3, "post": 0.8},
+   {"id": "g3", "text": "但请注意：所有彩色积木都是修饰成分，它们都挂在主干上。最高的三块积木，一块也没有变。"}]},
+  {"id": "dis", "lead": 0.8, "tail": 1.0, "lines": [
+   {"id": "d1", "text": "现在启动拆解程序，从外到内，一层一层拆。"},
+   {"id": "d2", "text": "拆掉定语从句。", "post": 1.2},
+   {"id": "d3", "text": "拆掉非谓语结构。", "post": 1.2},
+   {"id": "d4", "text": "拆掉介词短语。", "post": 1.2},
+   {"id": "d5", "text": "拆掉状语。", "post": 1.2},
+   {"id": "d6", "text": "最后，拆掉定语。", "post": 1.2},
+   {"id": "d7", "text": "剩下的，还是那句：The boy likes music."}]},
+  {"id": "re", "lead": 0.8, "tail": 1.0, "lines": [
+   {"id": "r1", "text": "所以遇到长难句，第一步，先找主干：谁，做了什么，对象是什么。"},
+   {"id": "r2", "text": "第二步，再处理修饰：每一块彩色积木，各自修饰哪一个核心。"}]},
+  {"id": "law", "lead": 0.8, "tail": 1.0, "lines": [
+   {"id": "l1", "text": "记住长难句分析的核心原则：先找主干，再处理修饰。"},
+   {"id": "l2", "text": "句子的长度，不等于核心结构的复杂程度。"}]},
+  {"id": "end", "lead": 0.5, "tail": 5.5, "lines": []}
+ ]
+}

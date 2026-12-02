@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>封面</title>
+<link rel="stylesheet" href="../node_modules/@fontsource/noto-sans-sc/700.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/noto-sans-sc/900.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/fredoka/700.css">
+<style>
+:root{--S:#3a86ff;--V:#ef233c;--O:#ff9f1c;--cn:"Noto Sans SC",sans-serif;--en:"Fredoka","Noto Sans SC",sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0b0f24;font-family:var(--cn);color:#fff}
+.c{position:relative;overflow:hidden;background:#16224f}
+.bg{position:absolute;background:url(../build/cover/bg_91.6.png) no-repeat;background-size:100% 100%}
+.myth{display:inline-flex;align-items:center;gap:16px;padding:12px 30px;border-radius:999px;background:rgba(40,10,30,.85);border:3px solid #ff5d8f;font-weight:900}
+.myth .x{color:#ff5d8f;font:700 1.1em var(--en)}
+h1{font-weight:900;line-height:1.08;letter-spacing:4px;text-shadow:0 8px 40px rgba(0,0,0,.6)}
+h1 .y{color:#fee440}
+.rule{display:inline-flex;align-items:center;gap:16px;font-weight:900}
+.rule b{padding:4px 24px;border-radius:18px;background:rgba(8,12,40,.75);border:4px solid currentColor}
+.rule .a{color:#ffd166} .rule .m{color:#5ee6cf} .rule i{font-style:normal;color:#c9d1f5;font-family:var(--en)}
+.core{display:flex;gap:14px;align-items:center}
+.core span{font:700 1em var(--en);padding:8px 26px;border-radius:16px;color:#fff;box-shadow:0 8px 0 rgba(0,0,0,.25)}
+.core .s{background:var(--S)}.core .v{background:var(--V)}.core .o{background:var(--O)}
+.stat{font-weight:900;color:#dfe5ff}
+.stat em{font-style:normal;font-family:var(--en);color:#ff6b8b} .stat strong{font-family:var(--en);color:#ffd166}
+/* portrait */
+#p{width:1080px;height:1440px}
+#p .bg{left:-86px;top:540px;width:1190px;height:670px}
+#p:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,#0b0f24 0%,rgba(11,15,36,.95) 36%,rgba(11,15,36,0) 46%,rgba(11,15,36,0) 66%,rgba(11,15,36,.95) 76%,#0b0f24 100%)}
+#p .top{position:absolute;z-index:2;left:0;right:0;top:70px;text-align:center}
+#p .myth{font-size:40px} #p h1{margin-top:30px;font-size:118px} #p .rule{margin-top:30px;font-size:52px}
+#p .bot{position:absolute;z-index:2;left:0;right:0;bottom:80px;display:flex;flex-direction:column;align-items:center;gap:26px}
+#p .core{font-size:62px} #p .stat{font-size:40px}
+/* landscape */
+#l{width:1920px;height:1080px}
+#l .bg{left:0;top:0;width:1920px;height:1080px}
+#l:before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse 60% 55% at 22% 18%,rgba(11,15,36,.97) 40%,rgba(11,15,36,0) 100%),linear-gradient(180deg,rgba(11,15,36,0) 70%,rgba(11,15,36,.95) 100%)}
+#l .top{position:absolute;z-index:2;left:90px;top:70px}
+#l .myth{font-size:36px} #l h1{margin-top:22px;font-size:112px} #l .rule{margin-top:24px;font-size:50px}
+#l .side{position:absolute;z-index:2;right:90px;bottom:60px;display:flex;flex-direction:column;align-items:flex-end;gap:22px}
+#l .core{font-size:56px} #l .stat{font-size:38px}
+</style></head><body>
+<div class="c" id="p"><div class="bg"></div>
+  <div class="top"><div class="myth"><span class="x">✗</span>句子越长，结构越复杂？</div>
+    <h1><span class="y">长难句</span><br>的形成与拆解</h1>
+    <div class="rule"><b class="a">先找主干</b><i>→</i><b class="m">再处理修饰</b></div></div>
+  <div class="bot"><div class="core"><span class="s">The boy</span><span class="v">likes</span><span class="o">music</span></div>
+    <div class="stat">句长 <em>18</em> 词 · 主干只有 <strong>3</strong> 块</div></div>
+</div>
+<div class="c" id="l"><div class="bg"></div>
+  <div class="top"><div class="myth"><span class="x">✗</span>句子越长，结构越复杂？</div>
+    <h1><span class="y">长难句</span>的形成与拆解</h1>
+    <div class="rule"><b class="a">先找主干</b><i>→</i><b class="m">再处理修饰</b></div></div>
+  <div class="side"><div class="stat">句长 <em>18</em> 词 · 主干只有 <strong>3</strong> 块</div><div class="core"><span class="s">The boy</span><span class="v">likes</span><span class="o">music</span></div></div>
+</div>
+</body></html>
