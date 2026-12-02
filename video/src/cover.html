@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>封面</title>
+<link rel="stylesheet" href="../node_modules/@fontsource/noto-sans-sc/700.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/noto-sans-sc/900.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/fredoka/600.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/fredoka/700.css">
+<style>
+:root{--E:#ff8a3d;--R:#45c8ff;--S:#55f08f;--pink:#ff5d8f;--cn:"Noto Sans SC",sans-serif;--en:"Fredoka","Noto Sans SC",sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#070b1f;font-family:var(--cn);color:#fff}
+.c{position:relative;overflow:hidden;background:#141a46}
+.bg{position:absolute;background:url(../build/cover/bg_131.png) no-repeat}
+.myth{display:inline-flex;align-items:center;gap:18px;padding:12px 30px;border-radius:999px;background:rgba(40,10,30,.82);border:3px solid var(--pink);font-weight:900}
+.myth s{text-decoration-color:var(--pink);text-decoration-thickness:6px}
+.myth .x{color:var(--pink);font:700 1.1em var(--en)}
+h1{font-weight:900;line-height:1.08;letter-spacing:4px;text-shadow:0 8px 40px rgba(0,0,0,.6)}
+h1 .hl{color:#ffd166}
+.eq{display:flex;align-items:center;gap:18px;font-weight:900}
+.eq b{padding:4px 26px;border-radius:20px;border:4px solid currentColor;background:rgba(8,12,40,.7)}
+.eq i{font-style:normal;font-family:var(--en);color:#c9d1f5}
+.time{color:var(--S)} .view{color:var(--R)}
+.chips{display:grid;gap:14px}
+.chip{border-radius:22px;background:rgba(12,16,50,.88);border:2px solid rgba(255,255,255,.16);text-align:center;padding:14px 0}
+.chip b{display:block;font:700 1em var(--en)}
+.chip span{display:block;font-size:.5em;font-weight:700;color:#aab3da;margin-top:2px}
+.k0 b{color:#ffb347}.k1 b{color:var(--R)}.k2 b{color:var(--S)}.k3 b{color:#c58bff}
+.badge{position:absolute;padding:10px 26px;border-radius:999px;background:linear-gradient(135deg,var(--R),#7b6cff);font-weight:900;letter-spacing:3px}
+
+/* portrait 3:4 */
+#p{width:1080px;height:1440px}
+#p .bg{left:-420px;top:380px;width:1920px;height:1080px;transform:scale(1.05);transform-origin:960px 520px}
+#p:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,#0b1030 0%,rgba(11,16,48,.96) 34%,rgba(11,16,48,0) 43%,rgba(11,16,48,0) 76%,rgba(9,12,38,.96) 85%,#090c26 100%)}
+#p .top{position:absolute;z-index:2;left:0;right:0;top:70px;text-align:center}
+#p .myth{font-size:40px}
+#p h1{margin-top:30px;font-size:112px}
+#p .eq{justify-content:center;margin-top:26px;font-size:66px}
+#p .chips{position:absolute;z-index:2;left:60px;right:60px;bottom:70px;grid-template-columns:repeat(4,1fr);font-size:44px}
+#p .badge{z-index:2;right:56px;top:640px;font-size:30px;display:none}
+
+/* landscape 16:9 */
+#l{width:1920px;height:1080px}
+#l .bg{left:420px;top:0;width:1920px;height:1080px}
+#l:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#0b1030 0%,rgba(11,16,48,.97) 38%,rgba(11,16,48,.0) 55%)}
+#l .top{position:absolute;z-index:2;left:90px;top:150px;width:860px}
+#l .myth{font-size:38px}
+#l h1{margin-top:34px;font-size:118px}
+#l .eq{margin-top:34px;font-size:68px}
+#l .chips{margin-top:60px;grid-template-columns:repeat(2,1fr);font-size:44px;width:760px}
+</style></head>
+<body>
+<div class="c" id="p">
+  <div class="bg"></div>
+  <div class="top">
+    <div class="myth"><span class="x">✗</span>过去的事只能用一般过去时？</div>
+    <h1><span class="hl">英语时态</span><br>的底层原理</h1>
+    <div class="eq"><span>时态 =</span><b class="time">时间</b><i>+</i><b class="view">视角</b></div>
+  </div>
+  <div class="chips">
+    <div class="chip k0"><b>ate</b><span>过去 · 整体</span></div>
+    <div class="chip k1"><b>was eating</b><span>过去 · 过程</span></div>
+    <div class="chip k2"><b>have eaten</b><span>现在 · 结果</span></div>
+    <div class="chip k3"><b>had eaten</b><span>过去 · 结果</span></div>
+  </div>
+</div>
+<div class="c" id="l">
+  <div class="bg"></div>
+  <div class="top">
+    <div class="myth"><span class="x">✗</span>过去的事只能用一般过去时？</div>
+    <h1><span class="hl">英语时态</span><br>的底层原理</h1>
+    <div class="eq"><span>时态 =</span><b class="time">时间</b><i>+</i><b class="view">视角</b></div>
+    <div class="chips">
+      <div class="chip k0"><b>ate</b><span>过去 · 整体</span></div>
+      <div class="chip k1"><b>was eating</b><span>过去 · 过程</span></div>
+      <div class="chip k2"><b>have eaten</b><span>现在 · 结果</span></div>
+      <div class="chip k3"><b>had eaten</b><span>过去 · 结果</span></div>
+    </div>
+  </div>
+</div>
+</body></html>
