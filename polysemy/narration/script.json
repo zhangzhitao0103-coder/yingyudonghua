@@ -1,0 +1,45 @@
+{
+ "voice": {"model": "vits-melo-tts-zh_en", "sid": 0, "speed": 0.96},
+ "segments": [
+  {"id": "intro", "lead": 0.8, "tail": 1.3, "lines": [
+   {"id": "i1", "text": "熟词生义：一个 run，为什么有这么多意思？"}]},
+  {"id": "mis", "lead": 0.6, "tail": 1.2, "lines": [
+   {"id": "m1", "text": "说到 run，很多同学脑子里只有一个意思：跑。"},
+   {"id": "m2", "text": "其他意思，流、运转、运行、经营，只好一个一个死记硬背。"},
+   {"id": "m3", "text": "其实，这些意思之间，藏着一条看得见的线。"}]},
+  {"id": "sc1", "lead": 0.6, "tail": 0.6, "lines": [
+   {"id": "s1", "text": "先看一个人在跑。双腿交替，身体不停地向前移动。"},
+   {"id": "s1e", "text": "He runs every morning.", "speed": 0.82, "pre": 0.2, "post": 0.5}]},
+  {"id": "sc2", "lead": 0.6, "tail": 0.6, "lines": [
+   {"id": "s2", "text": "把人换成水。水沿着河道，不停地向前流动。"},
+   {"id": "s2e", "text": "The river runs through the town.", "speed": 0.82, "pre": 0.2, "post": 0.5}]},
+  {"id": "sc3", "lead": 0.6, "tail": 0.6, "lines": [
+   {"id": "s3", "text": "再把水换成机器。齿轮不停地转动，机器在运转。"},
+   {"id": "s3e", "text": "The engine is running.", "speed": 0.82, "pre": 0.2, "post": 0.5}]},
+  {"id": "sc4", "lead": 0.6, "tail": 0.6, "lines": [
+   {"id": "s4", "text": "把机器换成电脑程序。代码一行行执行，程序在运行。"},
+   {"id": "s4e", "text": "The program is running.", "speed": 0.82, "pre": 0.2, "post": 0.5}]},
+  {"id": "sc5", "lead": 0.6, "tail": 0.8, "lines": [
+   {"id": "s5", "text": "最后，把程序换成一家公司。人员、资金和业务不停地运转，这就是经营。"},
+   {"id": "s5e", "text": "She runs a small company.", "speed": 0.82, "pre": 0.2, "post": 0.5}]},
+  {"id": "abs", "lead": 0.8, "tail": 1.0, "lines": [
+   {"id": "x1", "text": "把五个场景抽象出来：人在移动，水在流动，齿轮在转动，程序在执行，公司在运转。"},
+   {"id": "x2", "text": "它们共享同一个核心：持续不断地动起来，运转下去。"}]},
+  {"id": "tree", "lead": 0.8, "tail": 1.0, "lines": [
+   {"id": "t1", "text": "以这个核心为树根，run 的词义像树枝一样生长出来。"},
+   {"id": "t2", "text": "人或动物移动，是跑，也可以是逃跑。"},
+   {"id": "t3", "text": "液体移动，是流，比如流鼻涕。"},
+   {"id": "t4", "text": "机器和程序动起来，是运转、运行。"},
+   {"id": "t5", "text": "让一个组织运转起来，就是经营、管理，甚至主持会议。"},
+   {"id": "t6", "text": "在时间上一直持续，就是持续，比如一部剧连演两年。"}]},
+  {"id": "meth", "lead": 0.8, "tail": 1.0, "lines": [
+   {"id": "h1", "text": "所以，学习一词多义，不要孤立地背诵所有中文释义。"},
+   {"id": "h2", "text": "第一，抓住核心义；第二，理解语义怎样延伸；第三，放进具体语境里判断。"},
+   {"id": "h3", "text": "比如这句：", "post": 0.1},
+   {"id": "h3e", "text": "She runs a bakery.", "speed": 0.82, "pre": 0.1, "post": 0.4},
+   {"id": "h4", "text": "宾语是一家面包店，是一个组织，所以 run 在这里是经营。"}]},
+  {"id": "law", "lead": 0.8, "tail": 1.0, "lines": [
+   {"id": "l1", "text": "一个核心，多条延伸，语境定义。这就是熟词生义的底层逻辑。"}]},
+  {"id": "end", "lead": 0.5, "tail": 5.5, "lines": []}
+ ]
+}

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>封面</title>
+<link rel="stylesheet" href="../node_modules/@fontsource/noto-sans-sc/700.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/noto-sans-sc/900.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/fredoka/700.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0a0d22;font-family:"Noto Sans SC",sans-serif;color:#fff}
+.c{position:relative;overflow:hidden;background:#2f2766}
+#p:before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,#2f2766 0%,#2f2766 23%,rgba(47,39,102,0) 33%,rgba(47,39,102,0) 70%,#2a1f55 80%,#2a1f55 100%)}
+#p .top,#p #pl,#p .core{position:absolute;z-index:2}#p #pl{inset:0}
+.bg{position:absolute;background:url(../build/cover/bg_124.png) no-repeat;background-size:100% 100%}
+.myth{display:inline-flex;align-items:center;gap:14px;padding:10px 28px;border-radius:999px;background:rgba(40,10,30,.85);border:3px solid #ff5d8f;font-weight:900}
+.myth .x{color:#ff5d8f;font:700 1.1em Fredoka}
+h1{font-weight:900;letter-spacing:4px;line-height:1.05;text-shadow:0 8px 40px rgba(0,0,0,.5)}
+h1 .w{font-family:Fredoka;color:#ff9f43}
+.sub{font-weight:900;color:#ffd166}
+.lab{position:absolute;transform:translate(-50%,-100%);padding:6px 18px;border-radius:14px;background:rgba(12,16,44,.88);border:3px solid var(--c);color:var(--c);font-weight:900;white-space:nowrap}
+.root{position:absolute;transform:translate(-50%,0);padding:4px 30px;border-radius:18px;background:#fff;color:#0a0d22;font:700 1em Fredoka}
+.core{position:absolute;left:0;right:0;text-align:center;font-weight:900;color:#fff}
+.core b{color:#ffd166}
+#p{width:1080px;height:1440px} #p .bg{left:-190px;top:330px;width:1459px;height:821px}
+#p .top{position:absolute;left:0;right:0;top:70px;text-align:center}
+#p .myth{font-size:38px} #p h1{margin-top:26px;font-size:128px} #p .sub{margin-top:18px;font-size:50px}
+#p .lab{font-size:34px} #p .root{font-size:58px}
+#p .core{bottom:110px;font-size:44px}
+#l{width:1920px;height:1080px} #l .bg{left:0;top:0;width:1920px;height:1080px}
+#l .top{position:absolute;left:0;right:0;top:50px;text-align:center}
+#l .myth{font-size:32px} #l h1{margin-top:18px;font-size:104px} #l h1 br{display:none}
+#l .lab{font-size:34px} #l .root{font-size:52px}
+</style></head><body>
+<div class="c" id="p"><div class="bg"></div>
+  <div class="top"><div class="myth"><span class="x">✗</span>run 只能是“跑”？</div>
+    <h1>熟词生义<br><span class="w">run</span></h1><div class="sub">一个核心 · 多条延伸 · 语境定义</div></div>
+  <div id="pl"></div>
+  <div class="core">核心：持续地<b>动起来</b> · <b>运转下去</b></div>
+</div>
+<div class="c" id="l"><div class="bg"></div>
+  <div class="top"><div class="myth"><span class="x">✗</span>run 只能是“跑”？</div>
+    <h1>熟词生义 <span class="w">run</span></h1></div>
+  <div id="ll"></div>
+</div>
+<script>
+const N=[[315,690,'跑','#ff9f43'],[482,550,'流','#38bdf8'],[776,468,'运转','#facc15'],[1143,468,'运行','#4ade80'],[1442,550,'经营','#a78bfa'],[1615,690,'持续','#f472b6']];
+function put(id,sx,ox,oy,W){const el=document.getElementById(id);el.innerHTML=N.map(([x,y,t,c])=>`<div class="lab" style="--c:${c};left:${Math.min(W-80,Math.max(80,ox+x*sx))}px;top:${oy+y*sx-18}px">${t}</div>`).join('')+`<div class="root" style="left:${ox+960*sx}px;top:${oy+950*sx}px">run</div>`;}
+put('pl',.76,-190,330,1080); put('ll',1,0,0,1920);
+</script>
+</body></html>

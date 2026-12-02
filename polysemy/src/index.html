@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>熟词生义 · run</title>
+<link rel="stylesheet" href="../node_modules/@fontsource/noto-sans-sc/400.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/noto-sans-sc/700.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/noto-sans-sc/900.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/fredoka/500.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/fredoka/600.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/fredoka/700.css">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"../node_modules/three/build/three.module.js","three/addons/":"../node_modules/three/examples/jsm/"}}</script>
+</head>
+<body>
+<div id="stage">
+  <canvas id="gl"></canvas>
+  <div id="vignette"></div>
+
+  <div id="chip" class="ov"><span class="num"></span><span class="cn"></span><span class="en"></span></div>
+
+  <div id="title" class="ov">
+    <div class="kicker">One Word · Many Meanings</div>
+    <h1>熟词生义 <span class="w">run</span></h1>
+    <div class="sub">一词多义的底层逻辑</div>
+  </div>
+
+  <div id="myth" class="ov">
+    <div class="card head"><b>run</b><span>跑</span></div>
+    <div class="list"></div>
+    <div class="stamp">?</div>
+  </div>
+
+  <div id="mean" class="ov"><div class="zh"></div><div class="en"></div></div>
+  <div id="shelf" class="ov"></div>
+
+  <div id="core" class="ov">
+    <div class="k">核心义</div>
+    <div class="v">持续不断地<b>动起来</b>、<b>运转下去</b></div>
+    <div class="kw"><span class="a">移动</span><span class="b">运转</span><span class="c">持续</span></div>
+  </div>
+
+  <div id="leaves" class="ov"></div>
+  <div id="rootlab" class="ov"><b>run</b><span>核心：持续地动起来 · 运转下去</span></div>
+
+  <div id="meth" class="ov">
+    <div class="no"><span class="x">✗</span>孤立背：<s>跑</s><s>流</s><s>运转</s><s>运行</s><s>经营</s><s>主持</s><s>持续</s>…</div>
+    <div class="steps">
+      <div class="st s1"><i>1</i><b>抓核心义</b></div>
+      <div class="arrow">→</div>
+      <div class="st s2"><i>2</i><b>看语义延伸</b></div>
+      <div class="arrow">→</div>
+      <div class="st s3"><i>3</i><b>放进语境判断</b></div>
+    </div>
+  </div>
+  <div id="ctx" class="ov">
+    <div class="sen">She <b>runs</b> <u>a bakery</u>.</div>
+    <div class="why"><span class="o">a bakery = 一个组织</span><span class="ar">⟹</span><span class="r">run = 经营</span></div>
+  </div>
+
+  <div id="law" class="ov">
+    <div class="l1"><b class="a">一个核心</b> · <b class="b">多条延伸</b> · <b class="c">语境定义</b></div>
+    <div class="l2">理解核心与延伸，而不是孤立背诵中文释义</div>
+  </div>
+
+  <div id="endcard" class="ov">
+    <h2>熟词生义：<span class="w">run</span></h2>
+    <div class="core2">核心：持续地动起来 · 运转下去</div>
+    <div class="row"></div>
+    <div class="ref">理论参考 · 认知语言学：原型范畴与语义网络（Lakoff 1987；Langacker 1987）</div>
+  </div>
+
+  <div id="subs" class="ov"></div>
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
