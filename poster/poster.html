@@ -1,0 +1,89 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"Noto Sans CJK SC",sans-serif;color:#fff;background:#060d2b}
+.p{position:relative;overflow:hidden;background:
+ radial-gradient(ellipse at 85% 10%,rgba(73,156,255,.35),transparent 55%),
+ radial-gradient(ellipse at 5% 100%,rgba(255,138,30,.22),transparent 50%),
+ linear-gradient(160deg,#0b1a52 0%,#060d2b 60%,#050a22 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:60px 60px;mask-image:linear-gradient(180deg,#000,transparent 80%)}
+.tri{position:absolute;opacity:.10}
+.logo{display:block}
+.hero .l1{font-weight:900;letter-spacing:.06em;line-height:1.15}
+.hero .l1 b{font-weight:900}
+.rate{font-weight:900;display:flex;white-space:nowrap;align-items:baseline;line-height:1}
+.num{font-weight:900;background:linear-gradient(100deg,#ffd27a 0%,#ff9a2e 45%,#ff6a1a 100%);-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 6px 30px rgba(255,140,40,.35));letter-spacing:-.02em}
+.bar{height:6px;border-radius:3px;background:linear-gradient(90deg,#3161ff,#499cff 50%,#ffb347 80%,#ff6a1a)}
+.card{background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.14);border-radius:28px;backdrop-filter:blur(6px)}
+.tag{display:inline-flex;align-items:center;gap:14px;font-weight:900;letter-spacing:.12em;padding:.28em .9em .28em .7em;border-radius:999px;background:linear-gradient(90deg,#3161ff,#499cff)}
+.tag.o{background:linear-gradient(90deg,#ff8a1e,#ffb347)}
+.tag i{font-style:normal;font-size:.62em;opacity:.85;letter-spacing:.05em;font-weight:500}
+ul{list-style:none}
+li{position:relative;line-height:1.6;font-weight:500;color:rgba(255,255,255,.92)}
+li:before{content:"";position:absolute;left:0;top:.62em;width:.42em;height:.42em;border-radius:50%;background:#499cff;box-shadow:0 0 12px #499cff}
+.ben li:before{background:#ffb347;box-shadow:0 0 12px #ffb347}
+li strong{font-weight:700;color:#fff}
+em{font-style:normal;font-weight:700;color:#ffc061}
+.req em{color:#7fc0ff}
+.foot{color:rgba(255,255,255,.55);letter-spacing:.3em}
+
+/* ---------- landscape 1920x1080 ---------- */
+#h{width:1920px;height:1080px}
+#h .logo{position:absolute;left:110px;top:80px;height:64px}
+#h .hero{position:absolute;left:110px;top:300px;width:760px}
+#h .hero .l1{font-size:108px}
+#h .bar{width:150px;margin:44px 0 40px}
+#h .rate{font-size:96px}
+#h .num{font-size:190px;margin-left:8px}
+#h .sub{margin-top:50px;font-size:30px;color:rgba(255,255,255,.7);letter-spacing:.35em}
+#h .col{position:absolute;right:100px;top:80px;width:960px;display:flex;flex-direction:column;gap:36px}
+#h .card{padding:40px 48px 36px}
+#h .tag{font-size:40px;margin-bottom:22px}
+#h li{font-size:29px;padding-left:34px;margin-top:12px}
+#h .tri{right:-120px;bottom:-160px;width:900px}
+
+/* ---------- portrait 1080x1920 ---------- */
+#v{width:1080px;height:1920px}
+#v .logo{position:absolute;left:80px;top:80px;height:58px}
+#v .hero{position:absolute;left:80px;top:230px;width:920px}
+#v .hero .l1{font-size:104px}
+#v .bar{width:140px;margin:36px 0 26px}
+#v .rate{font-size:104px}
+#v .num{font-size:220px;margin-left:10px}
+#v .col{position:absolute;left:70px;right:70px;top:880px;display:flex;flex-direction:column;gap:36px}
+#v .card{padding:42px 46px 38px}
+#v .tag{font-size:42px;margin-bottom:20px}
+#v li{font-size:31px;padding-left:34px;margin-top:14px}
+#v .tri{right:-260px;top:120px;width:880px}
+#v .foot{position:absolute;left:0;right:0;bottom:60px;text-align:center;font-size:24px}
+</style></head><body>
+
+<template id="tpl-tri"><svg class="tri" viewBox="0 0 100 90"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#499cff"/><stop offset="1" stop-color="#ff8a1e"/></linearGradient></defs><path d="M5 5 L95 5 L50 85 Z" fill="none" stroke="url(#g)" stroke-width="6" stroke-linejoin="round"/></svg></template>
+
+<template id="tpl-cards">
+<div class="card req"><div class="tag">招聘条件 <i>REQUIREMENTS</i></div><ul>
+<li>毕业于<em>清华、北大、中科大、人大、复旦、南大、浙大</em>以及2023年<em>QS前50名</em>院校</li>
+<li><strong>获得过国家级奖项：</strong><em>在数学、物理、生物、化学、信息五大竞赛中获得过奖项</em></li>
+<li><strong>高考成绩优异：</strong>高考成绩<em>全省前100名</em></li></ul></div>
+<div class="card ben"><div class="tag o">福利待遇 <i>BENEFITS</i></div><ul>
+<li><strong>高竞争力工资：</strong>首年<em>年薪40-100万</em>，高中主理人职位年薪<em>50万</em>起步，优秀者<em>年薪可过100万</em></li>
+<li><strong>完善的成长晋升通道：</strong>加入<em>“有道明星教师人才专项计划”</em>，接受全方位系统培训</li>
+<li><strong>生活保障：</strong>优秀者可<em>解决北京户口</em></li></ul></div>
+</template>
+
+<div id="h" class="p"><div class="grid"></div><div class="slot-tri"></div>
+<img class="logo" src="logo.png">
+<div class="hero"><div class="l1">有道领世<br>主理人团队</div><div class="bar"></div>
+<div class="rate">清北率<span class="num">54%</span></div></div>
+<div class="col slot-cards"></div></div>
+
+<div id="v" class="p"><div class="grid"></div><div class="slot-tri"></div>
+<img class="logo" src="logo.png">
+<div class="hero"><div class="l1">有道领世<br>主理人团队</div><div class="bar"></div>
+<div class="rate">清北率<span class="num">54%</span></div></div>
+<div class="col slot-cards"></div>
+</div>
+
+<script>
+document.querySelectorAll('.slot-tri').forEach(s=>s.replaceWith(document.getElementById('tpl-tri').content.cloneNode(true)));
+document.querySelectorAll('.slot-cards').forEach(s=>s.appendChild(document.getElementById('tpl-cards').content.cloneNode(true)));
+</script></body></html>
